@@ -33,9 +33,7 @@ The Network devices should follow this standard while developing.
 * Protocols - set of rules for send/receive data.
 * and interfaces is communication between layers.
 
-**OSI Layers Explanation**
 
-![OSI Model](https://drive.google.com/file/d/1jqH_AJU7VCviPlZFr84QL2oV0ezx9Ewt/view?usp=sharing)
 
 
 
